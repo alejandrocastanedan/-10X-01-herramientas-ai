@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(which gh 2>/dev/null && gh auth status 2>&1 || echo \"GH CLI not available or not logged in\")",
+      "Bash(which git 2>/dev/null && git --version)",
+      "Read(//c/Users/aleja/.claude/**)",
+      "Bash(ls ~/.claude/skills/*/SKILL.md)",
+      "Bash(ls .claude/skills/*/SKILL.md)",
+      "Bash(git add:*)"
+    ]
+  }
+}
